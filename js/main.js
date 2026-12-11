@@ -51,7 +51,7 @@
 
     // Reveal-on-scroll
     var revealTargets = document.querySelectorAll(
-      ".section-head, .card, .step, .program, .mv-card, .sdg-list li, .partner, .contact-form"
+      ".section-head, .card, .step, .program, .mv-card, .sdg-list li, .partner, .contact-channels"
     );
     var revealObserver = new IntersectionObserver(function (entries, obs) {
       entries.forEach(function (entry) {
@@ -65,29 +65,6 @@
       el.classList.add("reveal");
       el.style.transitionDelay = (i % 4) * 70 + "ms";
       revealObserver.observe(el);
-    });
-  }
-
-  // Contact form (static: validates and shows a message; connect to a form service to receive submissions)
-  var form = document.getElementById("contact-form");
-  if (form) {
-    var status = form.querySelector(".form-status");
-    form.addEventListener("submit", function (e) {
-      e.preventDefault();
-      var valid = true;
-      form.querySelectorAll("[required]").forEach(function (field) {
-        var ok = field.value.trim() !== "" && (field.type !== "email" || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(field.value));
-        field.parentElement.classList.toggle("invalid", !ok);
-        if (!ok) valid = false;
-      });
-      if (!valid) {
-        status.textContent = "Please complete all required fields with valid details.";
-        status.className = "form-status err";
-        return;
-      }
-      status.textContent = "Thank you! Your message has been received. We'll be in touch soon.";
-      status.className = "form-status ok";
-      form.reset();
     });
   }
 })();
