@@ -419,6 +419,21 @@ p  { margin: 0 0 1em; }
   color: var(--crimson);
 }
 
+/* ---------- Page not found (404) ---------- */
+.notfound { background: var(--gold); color: var(--navy-deep); padding: clamp(3.5rem, 8vw, 6rem) 0; }
+.notfound-code {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(5rem, 16vw, 10rem);
+  line-height: 0.9;
+  margin: 0 0 0.5rem;
+}
+.notfound h1 { color: var(--navy-deep); font-size: clamp(2rem, 4vw, 3rem); max-width: 22ch; }
+.notfound-text { max-width: 46ch; font-size: 1.1rem; }
+.notfound-links { list-style: none; padding: 0; margin: 2.2rem 0 0; display: flex; flex-wrap: wrap; gap: 0.6rem 2rem; }
+.notfound .more { color: var(--navy-deep); }
+.notfound .more::after { color: var(--navy-deep); }
+
 /* ---------- Sections ---------- */
 .section { padding: clamp(4rem, 8vw, 6rem) 0; }
 .section-tight { padding: clamp(3rem, 6vw, 4.5rem) 0; }
