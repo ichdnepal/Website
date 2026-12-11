@@ -82,7 +82,49 @@
       </button>
 
       <nav id="site-nav" class="site-nav" aria-label="Main">
-        <a href="#about">About</a>
+        <div class="has-mega">
+          <button type="button" class="mega-toggle" aria-expanded="false" aria-controls="mega-about" data-section="#about">About us</button>
+          <div class="mega" id="mega-about">
+            <div class="container mega-inner">
+              <div class="mega-col">
+                <h2 class="mega-title">Who we are</h2>
+                <a class="mega-lead" href="#about">Our mission, vision and values</a>
+                <ul class="mega-links">
+                  <li><a href="/our-people">Our people</a></li>
+                  <li><a href="#chairperson">Message from Chairperson</a></li>
+                  <li><a href="#impact">Working across Nepal</a></li>
+                </ul>
+              </div>
+              <div class="mega-col">
+                <h2 class="mega-title">Our work</h2>
+                <a class="mega-lead" href="#approach">How we turn evidence into action</a>
+                <ul class="mega-links">
+                  <li><a href="#focus">Focus areas</a></li>
+                  <li><a href="#programs">Programs</a></li>
+                  <li><a href="#sdgs">Sustainable Development Goals</a></li>
+                </ul>
+              </div>
+              <div class="mega-col">
+                <h2 class="mega-title">Work with us</h2>
+                <a class="mega-lead" href="#partners">Partners and collaboration</a>
+                <ul class="mega-links">
+                  <li><a href="#contact">Partner with us</a></li>
+                  <li><a href="#contact">Volunteer or work with us</a></li>
+                </ul>
+              </div>
+              <div class="mega-feature">
+                <h2 class="mega-title">Contact us</h2>
+                <a class="feature-card" href="#contact">
+                  <span class="feature-img" aria-hidden="true"></span>
+                  <span class="feature-body">
+                    <strong>Get in touch</strong>
+                    <span class="more">Read more</span>
+                  </span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
         <a href="#focus">What we do</a>
         <a href="#approach">Approach</a>
         <a href="#programs">Programs</a>
@@ -108,13 +150,14 @@
     </section>
 
     <!-- ============ MESSAGE FROM CHAIRPERSON ============ -->
-    <section class="statement" aria-labelledby="chair-message-title">
+    <section id="chairperson" class="statement" aria-labelledby="chair-message-title">
       <div class="container">
         <h2 id="chair-message-title" class="eyebrow">Message from Chairperson</h2>
         <blockquote class="statement-quote">
           <p>We work with communities, government and global partners on climate resilience, disaster risk reduction (DRR), humanitarian response and public health, building a healthier and safer future for every person in Nepal and beyond.</p>
         </blockquote>
-        <p class="chair-sign">Chairperson, Institute for Climate, Health and Development</p>
+        <p class="chair-sign"><strong>Dr Shrijana Singh</strong>, Chairman, Institute for Climate, Health and Development</p>
+        <a href="/our-people" class="more statement-link">Meet our Board of Trustees</a>
       </div>
     </section>
 
@@ -184,7 +227,7 @@
     </section>
 
     <!-- ============ IMPACT NUMBERS ============ -->
-    <section class="impact" aria-labelledby="impact-title">
+    <section id="impact" class="impact" aria-labelledby="impact-title">
       <div class="container impact-inner">
         <div class="impact-head">
           <h2 id="impact-title">Working across Nepal</h2>
@@ -358,7 +401,7 @@
     </section>
 
     <!-- ============ SDG ALIGNMENT ============ -->
-    <section class="section">
+    <section id="sdgs" class="section">
       <div class="container split split-center">
         <div>
           <p class="eyebrow">Global Goals, Local Action</p>

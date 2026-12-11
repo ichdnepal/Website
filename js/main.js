@@ -27,14 +27,55 @@
     toggle.setAttribute("aria-expanded", String(open));
     toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
   });
+  // "About us" drop-down panel: hover or click on desktop, accordion on mobile
+  var megaItem = nav.querySelector(".has-mega");
+  var megaToggle = megaItem && megaItem.querySelector(".mega-toggle");
+  var desktop = window.matchMedia("(min-width: 861px)");
+  var megaTimer;
+  function setMega(open) {
+    clearTimeout(megaTimer);
+    megaItem.classList.toggle("open", open);
+    megaToggle.setAttribute("aria-expanded", String(open));
+  }
+  if (megaItem) {
+    megaToggle.addEventListener("click", function () {
+      setMega(!megaItem.classList.contains("open"));
+    });
+    megaItem.addEventListener("mouseenter", function () {
+      if (desktop.matches) setMega(true);
+    });
+    megaItem.addEventListener("mouseleave", function () {
+      if (desktop.matches) megaTimer = setTimeout(function () { setMega(false); }, 200);
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && megaItem.classList.contains("open")) {
+        setMega(false);
+        megaToggle.focus();
+      }
+    });
+    document.addEventListener("click", function (e) {
+      if (desktop.matches && !megaItem.contains(e.target)) setMega(false);
+    });
+    megaItem.addEventListener("focusout", function (e) {
+      if (desktop.matches && !megaItem.contains(e.relatedTarget)) setMega(false);
+    });
+  }
+
   nav.querySelectorAll("a").forEach(function (a) {
-    a.addEventListener("click", closeNav);
+    a.addEventListener("click", function () {
+      closeNav();
+      if (megaItem) setMega(false);
+    });
   });
 
-  // Highlight active section in nav
-  var links = Array.prototype.slice.call(nav.querySelectorAll('a[href^="#"]:not(.btn)'));
+  // Highlight active section in nav (top-level items only)
+  // (on other pages the menu links point to "/#section", so nothing is highlighted there)
+  function targetOf(l) { return l.getAttribute("href") || l.getAttribute("data-section"); }
+  var links = Array.prototype.slice.call(
+    nav.querySelectorAll(':scope > a:not(.btn), :scope > .has-mega > .mega-toggle')
+  ).filter(function (l) { return /^#/.test(targetOf(l)) && document.querySelector(targetOf(l)); });
   var sections = links
-    .map(function (l) { return document.querySelector(l.getAttribute("href")); })
+    .map(function (l) { return document.querySelector(targetOf(l)); })
     .filter(Boolean);
 
   if ("IntersectionObserver" in window) {
@@ -42,7 +83,7 @@
       entries.forEach(function (entry) {
         if (entry.isIntersecting) {
           links.forEach(function (l) {
-            l.classList.toggle("active", l.getAttribute("href") === "#" + entry.target.id);
+            l.classList.toggle("active", targetOf(l) === "#" + entry.target.id);
           });
         }
       });
