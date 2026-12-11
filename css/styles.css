@@ -278,7 +278,7 @@ p  { margin: 0 0 1em; }
   transition: box-shadow 0.2s;
 }
 .feature-card:hover { color: var(--navy-deep); box-shadow: var(--shadow-lg); }
-.feature-img { display: block; height: 150px; background: url("../images/hero-climate.jpg") center 70% / cover no-repeat; }
+.feature-img { display: block; height: 150px; background: url("../images/hero-community.jpg") center 70% / cover no-repeat; }
 .feature-body { display: grid; gap: 1.2rem; padding: 1.1rem 1.2rem 1.2rem; }
 .feature-body strong { font-family: var(--font-head); font-size: 1.1rem; }
 .feature-body .more { justify-self: end; }
@@ -297,7 +297,7 @@ p  { margin: 0 0 1em; }
   position: absolute;
   top: 0; right: 0; bottom: 0;
   left: calc(var(--edge) + 600px);
-  background: url("../images/hero-climate.jpg") center / cover no-repeat;
+  background: url("../images/hero-community.jpg") center 60% / cover no-repeat;
 }
 .hero-block {
   position: relative;
@@ -365,7 +365,7 @@ p  { margin: 0 0 1em; }
 /* ---------- Inner page banner (e.g. Our people) ---------- */
 .hero-page { min-height: clamp(280px, 40vh, 400px); }
 .hero-page .hero-block { width: min(100%, calc(var(--edge) + 520px)); }
-.hero-page .hero-photo { left: calc(var(--edge) + 480px); }
+.hero-page .hero-photo { left: calc(var(--edge) + 480px); background-position: center 38%; }
 .hero-page h1 { margin: 0; font-size: clamp(2.8rem, 6vw, 4.8rem); }
 
 .intro-card {
@@ -628,7 +628,7 @@ p  { margin: 0 0 1em; }
 .program-band-teal { background: var(--teal); }
 .program-band-navy { background: var(--navy); }
 .program-band-crimson { background: var(--crimson); }
-.program-band-photo { background: url("../images/hero-climate.jpg") center / cover no-repeat; }
+.program-band-photo { background: url("../images/hero-community.jpg") center / cover no-repeat; }
 .program-body { display: flex; flex-direction: column; flex: 1; padding: 1.4rem 1.4rem 1.2rem; }
 .program-body h3 { font-size: 1.15rem; margin-bottom: 0.6rem; }
 .program-body p { color: var(--muted); font-size: 0.95rem; }
