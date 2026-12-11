@@ -10,7 +10,8 @@
       "**/.*",
       "**/.*/**",
       "**/node_modules/**",
-      "tools/**"
+      "tools/**",
+      "brand/**"
     ],
     "cleanUrls": true,
     "headers": [

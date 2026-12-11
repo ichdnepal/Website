@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 10 100 76">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 10 130 80">
   <title>ICHD – Institute for Climate, Health and Development</title>
   <circle cx="28" cy="23" r="10" fill="#e8a33d"/>
   <path d="M6 78 L26 46 L36 60 L52 32 L68 58" fill="none" stroke="#0b3d4f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M68 58 L74 58 L80 42 L87 74 L92 58 L95 58" fill="none" stroke="#c8102e" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M68 58 H76 L84 28 L92 84 L98 58 H104 C108 46 112 46 116 58 H124" fill="none" stroke="#c8102e" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
