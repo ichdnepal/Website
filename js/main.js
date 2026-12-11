@@ -1,4 +1,4 @@
-// Nepal Center for Global Health and Sustainable Development — site script
+// Institute for Climate, Health and Development — site script
 (function () {
   "use strict";
 
