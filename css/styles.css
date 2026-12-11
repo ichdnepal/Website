@@ -158,9 +158,10 @@ p  { margin: 0 0 1em; }
   overflow: hidden;
   color: var(--white);
   background:
-    radial-gradient(ellipse at 85% 10%, rgba(232, 163, 61, 0.28), transparent 50%),
-    radial-gradient(ellipse at 10% 80%, rgba(18, 128, 138, 0.55), transparent 55%),
-    linear-gradient(160deg, var(--navy) 0%, var(--navy-deep) 100%);
+    /* dark tint, strongest on the left behind the text */
+    linear-gradient(90deg, rgba(7, 38, 52, 0.92) 0%, rgba(7, 38, 52, 0.75) 45%, rgba(7, 38, 52, 0.35) 100%),
+    url("../images/hero-climate.jpg") center / cover no-repeat,
+    var(--navy-deep);
   padding: clamp(5rem, 11vw, 9rem) 0 clamp(9rem, 16vw, 13rem);
 }
 .hero-inner { position: relative; z-index: 2; }
