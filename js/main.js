@@ -51,7 +51,7 @@
 
     // Reveal-on-scroll
     var revealTargets = document.querySelectorAll(
-      ".section-head, .card, .step, .program, .mv-card, .sdg-list li, .partner, .contact-channels"
+      ".section-head, .theme-card, .card, .step, .program, .mv-card, .stats li, .sdg-list li, .partner, .contact-channels"
     );
     var revealObserver = new IntersectionObserver(function (entries, obs) {
       entries.forEach(function (entry) {

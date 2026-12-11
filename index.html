@@ -57,7 +57,7 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -83,7 +83,7 @@
 
       <nav id="site-nav" class="site-nav" aria-label="Main">
         <a href="#about">About</a>
-        <a href="#focus">Focus Areas</a>
+        <a href="#focus">What we do</a>
         <a href="#approach">Approach</a>
         <a href="#programs">Programs</a>
         <a href="#partners">Partners</a>
@@ -95,62 +95,62 @@
   <main>
     <!-- ============ HERO ============ -->
     <section class="hero">
-      <div class="container hero-inner">
-        <div class="hero-copy">
-          <p class="eyebrow">Kathmandu, Nepal</p>
-          <h1>Institute for<br>Climate, Health<br><span class="accent">&amp; Development</span></h1>
-          <p class="hero-tagline">Healthier people, resilient communities, a sustainable Nepal</p>
-          <div class="hero-actions">
-            <a href="#programs" class="btn btn-primary">Explore Our Work</a>
-            <a href="#contact" class="btn btn-ghost">Partner With Us</a>
-          </div>
+      <div class="hero-photo" aria-hidden="true"></div>
+      <div class="hero-block">
+        <p class="hero-eyebrow">Kathmandu, Nepal</p>
+        <h1>Institute for Climate, Health &amp; Development</h1>
+        <p class="hero-tagline">Healthier people, resilient communities, a sustainable Nepal</p>
+        <div class="hero-actions">
+          <a href="#programs" class="btn btn-navy btn-arrow">Explore our work</a>
+          <a href="#contact" class="btn btn-outline-navy">Partner with us</a>
         </div>
-
-        <aside class="chair-message" aria-labelledby="chair-message-title">
-          <h2 id="chair-message-title" class="chair-title">Message from Chairperson</h2>
-          <blockquote>
-            <p>We work with communities, government and global partners on climate resilience, disaster risk reduction (DRR), humanitarian response and public health, building a healthier and safer future for every person in Nepal and beyond.</p>
-          </blockquote>
-          <p class="chair-sign">Chairperson, Institute for Climate, Health and Development</p>
-        </aside>
       </div>
-      <svg class="hero-mountains" viewBox="0 0 1440 260" preserveAspectRatio="none" aria-hidden="true">
-        <path d="M0 260 L0 170 L140 90 L240 150 L380 40 L520 140 L640 80 L760 160 L900 30 L1040 130 L1160 70 L1300 150 L1440 100 L1440 260 Z" fill="rgba(255,255,255,0.08)"/>
-        <path d="M0 260 L0 210 L180 140 L320 200 L480 120 L620 190 L780 130 L940 200 L1100 140 L1260 200 L1440 150 L1440 260 Z" fill="rgba(255,255,255,0.12)"/>
-        <path d="M0 260 L0 240 L1440 240 L1440 260 Z" fill="#f7f5f0"/>
-      </svg>
     </section>
 
-    <!-- ============ PILLARS STRIP ============ -->
-    <section class="pillars" aria-label="Our commitments">
-      <div class="container pillars-grid">
-        <div class="pillar">
-          <span class="pillar-icon" aria-hidden="true">
+    <!-- ============ MESSAGE FROM CHAIRPERSON ============ -->
+    <section class="statement" aria-labelledby="chair-message-title">
+      <div class="container">
+        <h2 id="chair-message-title" class="eyebrow">Message from Chairperson</h2>
+        <blockquote class="statement-quote">
+          <p>We work with communities, government and global partners on climate resilience, disaster risk reduction (DRR), humanitarian response and public health, building a healthier and safer future for every person in Nepal and beyond.</p>
+        </blockquote>
+        <p class="chair-sign">Chairperson, Institute for Climate, Health and Development</p>
+      </div>
+    </section>
+
+    <!-- ============ COMMITMENTS ============ -->
+    <section class="section section-paper section-tight" aria-label="Our commitments">
+      <div class="container theme-grid">
+        <article class="theme-card">
+          <span class="theme-icon theme-icon-crimson" aria-hidden="true">
             <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.35-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6C19 16.65 12 21 12 21z"/></svg>
           </span>
-          <div>
+          <div class="theme-body">
             <h3>Advancing Health</h3>
             <p>Evidence-driven research and interventions that improve health outcomes.</p>
+            <a href="#focus" class="more">Read more</a>
           </div>
-        </div>
-        <div class="pillar">
-          <span class="pillar-icon" aria-hidden="true">
+        </article>
+        <article class="theme-card">
+          <span class="theme-icon theme-icon-teal" aria-hidden="true">
             <svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg>
           </span>
-          <div>
+          <div class="theme-body">
             <h3>Strengthening Systems</h3>
             <p>Building capacity across governance, workforce, data and service delivery.</p>
+            <a href="#approach" class="more">Read more</a>
           </div>
-        </div>
-        <div class="pillar">
-          <span class="pillar-icon" aria-hidden="true">
+        </article>
+        <article class="theme-card">
+          <span class="theme-icon theme-icon-gold" aria-hidden="true">
             <svg viewBox="0 0 24 24"><path d="M12 3v18M3 12h18"/></svg>
           </span>
-          <div>
+          <div class="theme-body">
             <h3>Saving Lives</h3>
             <p>Reaching the most vulnerable with timely, quality and equitable care.</p>
+            <a href="#programs" class="more">Read more</a>
           </div>
-        </div>
+        </article>
       </div>
     </section>
 
@@ -173,7 +173,7 @@
             <h3>Our Vision</h3>
             <p>A healthy, equitable and resilient Nepal where every person can access quality care and live a full life.</p>
           </article>
-          <article class="mv-card">
+          <article class="mv-card mv-card-gold">
             <h3>Our Values</h3>
             <ul class="values">
               <li>Equity</li><li>Integrity</li><li>Evidence</li><li>Partnership</li><li>Sustainability</li>
@@ -183,8 +183,23 @@
       </div>
     </section>
 
+    <!-- ============ IMPACT NUMBERS ============ -->
+    <section class="impact" aria-labelledby="impact-title">
+      <div class="container impact-inner">
+        <div class="impact-head">
+          <h2 id="impact-title">Working across Nepal</h2>
+          <p>Our work spans every province, district and local level of the country.</p>
+        </div>
+        <ul class="stats">
+          <li><strong>7</strong><span>Provinces</span></li>
+          <li><strong>77</strong><span>Districts</span></li>
+          <li><strong>753</strong><span>Local levels</span></li>
+        </ul>
+      </div>
+    </section>
+
     <!-- ============ FOCUS AREAS ============ -->
-    <section id="focus" class="section section-tint">
+    <section id="focus" class="section section-paper">
       <div class="container">
         <div class="section-head">
           <p class="eyebrow">What We Do</p>
@@ -192,6 +207,20 @@
           <p>Our work spans climate action, disaster risk reduction, humanitarian response, health and sustainable development, connecting research, policy and practice.</p>
         </div>
         <div class="card-grid">
+          <article class="card">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24"><path d="M12 2c4 4 6 7.5 6 11a6 6 0 0 1-12 0c0-3.5 2-7 6-11z"/></svg>
+            </div>
+            <h3>Climate Change &amp; Health</h3>
+            <p>Helping communities and health services in Nepal adapt to climate change, and tackling air pollution, heat, water and sanitation risks.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg>
+            </div>
+            <h3>Disaster Risk Reduction &amp; Humanitarian Response</h3>
+            <p>Reducing disaster risk (DRR) and supporting humanitarian response to floods, landslides, earthquakes and disease outbreaks across Nepal.</p>
+          </article>
           <article class="card">
             <div class="card-icon">
               <svg viewBox="0 0 24 24"><path d="M4 21V9l8-6 8 6v12H4z"/><path d="M10 21v-6h4v6"/></svg>
@@ -219,20 +248,6 @@
             </div>
             <h3>Non-Communicable Diseases</h3>
             <p>Addressing hypertension, diabetes, cancer and mental health through prevention and integrated care.</p>
-          </article>
-          <article class="card">
-            <div class="card-icon">
-              <svg viewBox="0 0 24 24"><path d="M12 2c4 4 6 7.5 6 11a6 6 0 0 1-12 0c0-3.5 2-7 6-11z"/></svg>
-            </div>
-            <h3>Climate Change &amp; Health</h3>
-            <p>Helping communities and health services in Nepal adapt to climate change, and tackling air pollution, heat, water and sanitation risks.</p>
-          </article>
-          <article class="card">
-            <div class="card-icon">
-              <svg viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg>
-            </div>
-            <h3>Disaster Risk Reduction &amp; Humanitarian Response</h3>
-            <p>Reducing disaster risk (DRR) and supporting humanitarian response to floods, landslides, earthquakes and disease outbreaks across Nepal.</p>
           </article>
           <article class="card">
             <div class="card-icon">
@@ -285,37 +300,58 @@
     </section>
 
     <!-- ============ PROGRAMS ============ -->
-    <section id="programs" class="section section-dark">
+    <!-- Replace these sample programs with your current projects. -->
+    <section id="programs" class="section section-paper">
       <div class="container">
-        <div class="section-head">
-          <p class="eyebrow eyebrow-light">Our Initiatives</p>
-          <h2>Programs</h2>
-          <p>A selection of program areas. Replace these with your current projects.</p>
+        <div class="section-row">
+          <div>
+            <p class="eyebrow">Our Initiatives</p>
+            <h2>Practical solutions for people and planet</h2>
+          </div>
+          <a href="#contact" class="btn btn-gold btn-arrow">Partner with us</a>
         </div>
         <div class="program-grid">
           <article class="program">
-            <span class="tag">Primary Health Care</span>
-            <h3>Healthy Communities Initiative</h3>
-            <p>Strengthening primary health care and community health workers in rural and hard-to-reach municipalities.</p>
-            <a href="#contact" class="link-arrow">Learn more</a>
+            <div class="program-band program-band-teal" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.35-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6C19 16.65 12 21 12 21z"/></svg>
+            </div>
+            <div class="program-body">
+              <h3>Healthy Communities Initiative</h3>
+              <span class="tag">Primary Health Care</span>
+              <p>Strengthening primary health care and community health workers in rural and hard-to-reach municipalities.</p>
+              <a href="#contact" class="more">Learn more</a>
+            </div>
           </article>
           <article class="program">
-            <span class="tag">Research</span>
-            <h3>Nepal Health Evidence Hub</h3>
-            <p>A platform for generating, synthesising and sharing health research to inform national and provincial policy.</p>
-            <a href="#contact" class="link-arrow">Learn more</a>
+            <div class="program-band program-band-navy" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M7 14l3-3 3 2 4-5"/></svg>
+            </div>
+            <div class="program-body">
+              <h3>Nepal Health Evidence Hub</h3>
+              <span class="tag">Research</span>
+              <p>A platform for generating, synthesising and sharing health research to inform national and provincial policy.</p>
+              <a href="#contact" class="more">Learn more</a>
+            </div>
           </article>
           <article class="program">
-            <span class="tag">Climate &amp; Health</span>
-            <h3>Resilient Health Facilities</h3>
-            <p>Helping health facilities prepare for climate shocks and disasters while reducing their environmental footprint.</p>
-            <a href="#contact" class="link-arrow">Learn more</a>
+            <div class="program-band program-band-photo" aria-hidden="true"></div>
+            <div class="program-body">
+              <h3>Resilient Health Facilities</h3>
+              <span class="tag">Climate &amp; Health</span>
+              <p>Helping health facilities prepare for climate shocks and disasters while reducing their environmental footprint.</p>
+              <a href="#contact" class="more">Learn more</a>
+            </div>
           </article>
           <article class="program">
-            <span class="tag">Training</span>
-            <h3>Global Health Leadership Fellowship</h3>
-            <p>Mentorship and training for early-career Nepali health professionals and researchers.</p>
-            <a href="#contact" class="link-arrow">Learn more</a>
+            <div class="program-band program-band-crimson" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="3"/><path d="M5 21c0-4 3-7 7-7s7 3 7 7"/></svg>
+            </div>
+            <div class="program-body">
+              <h3>Global Health Leadership Fellowship</h3>
+              <span class="tag">Training</span>
+              <p>Mentorship and training for early-career Nepali health professionals and researchers.</p>
+              <a href="#contact" class="more">Learn more</a>
+            </div>
           </article>
         </div>
       </div>
@@ -341,12 +377,13 @@
     </section>
 
     <!-- ============ PARTNERS ============ -->
-    <section id="partners" class="section section-tint">
+    <!-- Add partner logos here. -->
+    <section id="partners" class="section section-paper">
       <div class="container">
         <div class="section-head">
           <p class="eyebrow">Collaboration</p>
           <h2>Working Together</h2>
-          <p>We collaborate with government, academia, civil society, development partners and communities. Add partner logos here.</p>
+          <p>We collaborate with government, academia, civil society, development partners and communities.</p>
         </div>
         <div class="partner-grid">
           <div class="partner">Government of Nepal</div>
@@ -366,7 +403,7 @@
           <h2>Join us in building a healthier, safer and climate-resilient Nepal</h2>
           <p>Partner, collaborate, volunteer or support our work.</p>
         </div>
-        <a href="#contact" class="btn btn-light">Get in Touch</a>
+        <a href="#contact" class="btn btn-gold btn-arrow">Get in touch</a>
       </div>
     </section>
 
@@ -398,7 +435,7 @@
               <strong>Message us on Facebook</strong>
               <small>Follow our updates and send us a message</small>
             </span>
-            <span class="channel-arrow" aria-hidden="true">&rarr;</span>
+            <span class="channel-arrow" aria-hidden="true">&rsaquo;</span>
           </a>
           <a class="channel channel-email" href="mailto:ichdnepal@gmail.com">
             <span class="channel-icon" aria-hidden="true">
@@ -408,7 +445,7 @@
               <strong>Email us</strong>
               <small>ichdnepal@gmail.com</small>
             </span>
-            <span class="channel-arrow" aria-hidden="true">&rarr;</span>
+            <span class="channel-arrow" aria-hidden="true">&rsaquo;</span>
           </a>
         </div>
       </div>
@@ -418,34 +455,38 @@
   <!-- ============ FOOTER ============ -->
   <footer class="site-footer">
     <div class="container footer-grid">
-      <div>
-        <a href="#top" class="brand brand-footer">
-          <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
-            <rect width="64" height="64" rx="14" fill="#ffffff"/>
-            <path d="M8 48 L24 22 L32 34 L40 18 L56 48 Z" fill="#0b3d4f"/>
-            <path d="M29 40h6v-6h4v6h6v4h-6v6h-4v-6h-6z" fill="#c8102e"/>
-          </svg>
-          <span class="brand-text"><strong>ICHD</strong></span>
-        </a>
-        <p class="footer-tagline">Advancing Health. Strengthening Systems. Saving Lives.</p>
+      <div class="footer-about">
+        <p class="footer-tagline">Healthier people, resilient communities, a sustainable Nepal</p>
+        <address>
+          Institute for Climate, Health and Development<br>
+          Kathmandu, Nepal
+        </address>
+        <p class="footer-contact"><a href="tel:+9779841486686">Call us on +977-9841486686</a></p>
       </div>
       <div>
         <h4>Explore</h4>
-        <ul>
-          <li><a href="#about">About</a></li>
-          <li><a href="#focus">Focus Areas</a></li>
+        <ul class="footer-links">
+          <li><a href="#about">About us</a></li>
+          <li><a href="#focus">What we do</a></li>
           <li><a href="#programs">Programs</a></li>
           <li><a href="#partners">Partners</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
       </div>
       <div>
-        <h4>Get Involved</h4>
-        <ul>
-          <li><a href="#contact">Partner with us</a></li>
-          <li><a href="#contact">Careers</a></li>
-          <li><a href="#contact">Volunteer</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
+        <div class="footer-box">
+          <h4>Stay connected</h4>
+          <p>Follow our work and get in touch.</p>
+          <a href="mailto:ichdnepal@gmail.com" class="btn btn-gold btn-sm">Email us</a>
+        </div>
+        <div class="social">
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="ICHD on Facebook">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-5 2.2-5 5v2H6v4h3v9h4v-9h3l1-4h-4V9c0-.6.4-1 1-1z"/></svg>
+          </a>
+          <a href="mailto:ichdnepal@gmail.com" aria-label="Email ICHD">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="stroke"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+          </a>
+        </div>
       </div>
     </div>
     <div class="container footer-bottom">
