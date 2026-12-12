@@ -68,6 +68,40 @@
     });
   });
 
+  // Focus areas: only the highlights show until an area is clicked.
+  // One area's details are open at a time; clicking it again closes them.
+  var focusButtons = Array.prototype.slice.call(document.querySelectorAll(".focus-btn"));
+  function showFocus(btn, open) {
+    var panel = document.getElementById(btn.getAttribute("aria-controls"));
+    btn.setAttribute("aria-expanded", String(open));
+    btn.closest(".focus-card").classList.toggle("is-open", open);
+    if (panel) panel.hidden = !open;
+    return panel;
+  }
+  function toggleFocus(btn, forceOpen) {
+    var open = forceOpen || btn.getAttribute("aria-expanded") !== "true";
+    focusButtons.forEach(function (b) { showFocus(b, false); });
+    return open ? showFocus(btn, true) : null;
+  }
+  focusButtons.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var panel = toggleFocus(btn);
+      if (panel) panel.scrollIntoView({ block: "nearest" });
+    });
+  });
+  // A "Read more" link that points at a focus area scrolls to it and opens it.
+  // The page address is left unchanged, so a reload never opens an area by itself.
+  document.querySelectorAll('a[href^="#focus-"]').forEach(function (a) {
+    a.addEventListener("click", function (e) {
+      var card = document.getElementById(a.getAttribute("href").slice(1));
+      var btn = card && card.querySelector(".focus-btn");
+      if (!btn) return;
+      e.preventDefault();
+      toggleFocus(btn, true);
+      card.scrollIntoView({ block: "start" });
+    });
+  });
+
   // Highlight active section in nav (top-level items only)
   // (on other pages the menu links point to "/#section", so nothing is highlighted there)
   function targetOf(l) { return l.getAttribute("href") || l.getAttribute("data-section"); }

@@ -12,6 +12,7 @@
       "**/node_modules/**",
       "tools/**",
       "brand/**",
+      "content/**",
       "our-people.html",
       "images/people/**"
     ],
