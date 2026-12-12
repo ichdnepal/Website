@@ -11,9 +11,15 @@
       "**/.*/**",
       "**/node_modules/**",
       "tools/**",
-      "brand/**"
+      "brand/**",
+      "our-people.html",
+      "images/people/**"
     ],
     "cleanUrls": true,
+    "redirects": [
+      { "source": "/our-people", "destination": "/", "type": 302 },
+      { "source": "/our-people.html", "destination": "/", "type": 302 }
+    ],
     "headers": [
       {
         "source": "**",
