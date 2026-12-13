@@ -26,6 +26,8 @@ No search volumes, rankings or backlink counts appear here: the site is new, and
 
 ### Google Search Console (most important, about 20 minutes)
 
+**Done on 13 December 2026.** `ichdnepal.org` is verified as a Domain property in the ICHD Nepal Google account (ichdnepal@gmail.com). The sitemap was submitted and read (4 pages found), and indexing was requested for all four pages. Verification depends on the `google-site-verification=…` TXT record in Cloudflare: **don't delete it.** Still worth doing: step 8 (add a second owner).
+
 1. Go to search.google.com/search-console and sign in with the Google account ICHD will keep long term (for example ichdnepal@gmail.com).
 2. Choose **Add property → Domain**, and type `ichdnepal.org`.
 3. Google shows a TXT record starting `google-site-verification=`. Copy it.
@@ -41,7 +43,7 @@ No search volumes, rankings or backlink counts appear here: the site is new, and
 
 ### Bing Webmaster Tools (5 minutes)
 
-At bing.com/webmasters, sign in and choose **Import from Google Search Console**. Bing also feeds DuckDuckGo and Yahoo.
+**Done on 13 December 2026.** Signed in to Bing Webmaster Tools with the ICHD Nepal Google account and imported `https://ichdnepal.org/` from Search Console. The sitemap was submitted, and all four pages were sent through URL Submission. Bing was given read-only access to Search Console; this can be removed at any time in the Google Account under **Security → Your connections to third-party apps & services**, but Bing then stops refreshing the site's verification. Bing also feeds DuckDuckGo and Yahoo.
 
 ### Social profiles
 
