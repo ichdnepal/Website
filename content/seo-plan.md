@@ -47,7 +47,7 @@ No search volumes, rankings or backlink counts appear here: the site is new, and
 
 ### Social profiles
 
-Create an ICHD Facebook page and a LinkedIn organisation page using the same name, logo and description as the website. Send the addresses to whoever maintains the site: they go in the website's links and in the structured data (`sameAs`), which helps Google connect the profiles to ICHD.
+Create an ICHD Facebook page and a LinkedIn organisation page using the same name, logo and description as the website. **Facebook done:** https://www.facebook.com/ichdnepal/ is linked from the contact section and footer, and listed in `sameAs` (13 December 2026). LinkedIn is still to do. Send the addresses to whoever maintains the site: they go in the website's links and in the structured data (`sameAs`), which helps Google connect the profiles to ICHD.
 
 ### Links from other websites
 

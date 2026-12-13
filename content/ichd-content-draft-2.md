@@ -131,7 +131,8 @@ Primary SDGs: 11 and 13 · Supporting SDGs: 10 and 17
 - Gender equality and social inclusion (GESI)
 - Research and evidence
 - Policy, governance and institutional strengthening
-- Monitoring, evaluation and learning
+- Monitoring, evaluation, accountability and learning (MEAL)
+- Safeguarding and protection from sexual exploitation, abuse and harassment (PSEAH)
 
 ---
 
@@ -145,7 +146,7 @@ ICHD works through six complementary services, always within our three focus are
 - **Policy and technical advice:** support for policy development, strategic planning, institutional strengthening and programme design.
 - **Training and capacity development:** practical training, technical workshops, simulation exercises and mentoring for individuals and institutions.
 - **Programme design and implementation:** designing and delivering climate, health and resilience programmes with partner institutions and communities, with local ownership and measurable results.
-- **Monitoring, evaluation and learning:** monitoring, evaluation and results-based management that strengthen accountability and improve programmes.
+- **Monitoring, evaluation, accountability and learning (MEAL):** monitoring, evaluation and results-based management that strengthen accountability and improve programmes.
 - **Partnerships and resource mobilization:** building partnerships, developing joint projects and proposals, and helping bring technical and financial resources to work in our focus areas.
 
 ---
