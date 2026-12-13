@@ -136,8 +136,37 @@ p  { margin: 0 0 1em; }
 }
 
 .brand { display: flex; align-items: center; gap: 0.75rem; color: var(--navy); }
-.brand-mark { width: 75px; height: 46px; flex-shrink: 0; }
+.brand-mark { width: 75px; height: 50px; flex-shrink: 0; }
 .brand-text { display: flex; flex-direction: column; line-height: 1.1; }
+/* Logo animation on page load (and again on hover): the sun rises and
+   its rays turn out, then the mountain draws, then the heartbeat runs across */
+.brand-mark .brand-sun { transform-box: fill-box; transform-origin: center; }
+/* The rays turn out from the centre of the disc (2/3 of the way down their box,
+   because no ray points downwards) */
+.brand-mark .brand-rays { transform-box: fill-box; transform-origin: 50% 66.667%; }
+.brand-mark.is-drawing .brand-sun { animation: brand-sunrise 0.6s cubic-bezier(.2,.8,.3,1.2) both; }
+.brand-mark.is-drawing .brand-rays { animation: brand-rays 0.55s ease-out 0.35s both; }
+.brand-mark.is-drawing .brand-mountain { animation: brand-draw 0.7s ease-in-out 0.8s both; }
+.brand-mark.is-drawing .brand-pulse { animation: brand-draw 0.9s ease-in-out 1.45s both; }
+@keyframes brand-sunrise {
+  from { opacity: 0; transform: translateY(14px) scale(0.4); }
+  to   { opacity: 1; transform: none; }
+}
+@keyframes brand-rays {
+  from { opacity: 0; transform: scale(0.55) rotate(-35deg); }
+  to   { opacity: 1; transform: none; }
+}
+@keyframes brand-draw {
+  from { stroke-dasharray: 100; stroke-dashoffset: 100; opacity: 0; }
+  8%   { opacity: 1; }
+  to   { stroke-dasharray: 100; stroke-dashoffset: 0; opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .brand-mark.is-drawing .brand-sun,
+  .brand-mark.is-drawing .brand-rays,
+  .brand-mark.is-drawing .brand-mountain,
+  .brand-mark.is-drawing .brand-pulse { animation: none; }
+}
 .brand-text strong { font-family: var(--font-display); font-size: 1.55rem; font-weight: 700; letter-spacing: 0.05em; }
 .brand-text small { font-size: 0.72rem; color: var(--muted); }
 

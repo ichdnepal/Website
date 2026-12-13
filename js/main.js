@@ -6,6 +6,17 @@
   var yearEl = document.getElementById("year");
   if (yearEl) yearEl.textContent = new Date().getFullYear();
 
+  // Logo: play the drawing animation again when the pointer moves onto it
+  var brandMark = document.querySelector(".brand-mark");
+  var brandLink = brandMark && brandMark.closest(".brand");
+  if (brandLink) {
+    brandLink.addEventListener("mouseenter", function () {
+      brandMark.classList.remove("is-drawing");
+      void brandMark.getBoundingClientRect(); // restart the CSS animation
+      brandMark.classList.add("is-drawing");
+    });
+  }
+
   // Header shadow on scroll
   var header = document.querySelector(".site-header");
   function onScroll() {
