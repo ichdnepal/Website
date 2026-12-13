@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ICHD Nepal | Climate, Health &amp; Disaster Resilience</title>
-  <meta name="description" content="ICHD is a Nepal-based not-for-profit working on climate and health, health emergencies and emergency care, and disaster and climate resilient development.">
+  <title>Institute for Climate, Health and Development (ICHD) | Nepal</title>
+  <meta name="description" content="ICHD Nepal works on climate and health, health emergencies and emergency care, and disaster and climate resilient development through research and partnerships.">
   <link rel="canonical" href="https://ichdnepal.org/">
   <meta name="robots" content="index, follow, max-image-preview:large">
 
   <!-- Social sharing (Facebook, LinkedIn, WhatsApp, X) -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Institute for Climate, Health and Development (ICHD)">
-  <meta property="og:title" content="ICHD Nepal | Climate, Health &amp; Disaster Resilience">
-  <meta property="og:description" content="A Nepal-based not-for-profit working on climate and health, health emergencies and emergency care, and disaster and climate resilient development.">
+  <meta property="og:title" content="Institute for Climate, Health and Development (ICHD) | Nepal">
+  <meta property="og:description" content="ICHD Nepal works on climate and health, health emergencies and emergency care, and disaster and climate resilient development through research and partnerships.">
   <meta property="og:url" content="https://ichdnepal.org/">
   <meta property="og:image" content="https://ichdnepal.org/images/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -26,6 +26,7 @@
   {
     "@context": "https://schema.org",
     "@type": "NGO",
+    "@id": "https://ichdnepal.org/#organization",
     "name": "Institute for Climate, Health and Development",
     "alternateName": ["ICHD", "ICHD Nepal"],
     "url": "https://ichdnepal.org/",
@@ -35,6 +36,7 @@
     "image": "https://ichdnepal.org/images/hero-community.jpg",
     "description": "A Nepal-based not-for-profit research and development institution working on climate and health, health emergencies and emergency care, and disaster and climate resilient development.",
     "foundingDate": "2026",
+    "slogan": "Healthier people, resilient communities, a sustainable Nepal",
     "address": {
       "@type": "PostalAddress",
       "addressLocality": "Kathmandu",
@@ -53,8 +55,22 @@
     ]
   }
   </script>
-  <link rel="preload" href="/images/hero-community.jpg" as="image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": "https://ichdnepal.org/#website",
+    "name": "ICHD Nepal",
+    "alternateName": ["Institute for Climate, Health and Development", "ICHD"],
+    "url": "https://ichdnepal.org/",
+    "inLanguage": "en",
+    "publisher": { "@id": "https://ichdnepal.org/#organization" }
+  }
+  </script>
+  <link rel="preload" href="/images/hero-community-800.jpg" as="image" media="(max-width: 760px)">
+  <link rel="preload" href="/images/hero-community.jpg" as="image" media="(min-width: 761px)">
   <!-- COMMON HEAD START: kept identical on every page by tools/sync-layout.js; edit it in index.html -->
+  <meta property="og:locale" content="en_GB">
   <meta name="theme-color" content="#0b3d4f">
   <meta name="geo.region" content="NP">
   <meta name="geo.placename" content="Kathmandu, Nepal">
@@ -65,7 +81,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/styles.css?v=f115332646">
+  <link rel="stylesheet" href="/css/styles.css?v=6e96800235">
   <!-- COMMON HEAD END -->
 </head>
 <body>
@@ -95,25 +111,28 @@
           <div class="mega" id="mega-about">
             <div class="container mega-inner">
               <div class="mega-col">
-                <h2 class="mega-title">Who we are</h2>
+                <p class="mega-title">Who we are</p>
                 <a class="mega-lead" href="#about">Our mission, vision and values</a>
                 <ul class="mega-links">
                   <li><a href="#chairperson">Message from Chairperson</a></li>
                   <li><a href="#why-nepal">Why Nepal</a></li>
+                  <li><a href="#approach">How we work</a></li>
                 </ul>
               </div>
               <div class="mega-col">
-                <h2 class="mega-title">Our work</h2>
+                <p class="mega-title">Our work</p>
                 <a class="mega-lead" href="#focus">Our three focus areas</a>
                 <ul class="mega-links">
+                  <li><a href="/climate-and-health">Climate and Health</a></li>
+                  <li><a href="/health-emergencies">Health Emergencies and Emergency Care</a></li>
+                  <li><a href="/disaster-and-climate-resilience">Disaster and Climate Resilient Development</a></li>
                   <li><a href="#services">What we do</a></li>
-                  <li><a href="#approach">How we work</a></li>
                   <li><a href="#research">Research and knowledge</a></li>
                   <li><a href="#sdgs">Sustainable Development Goals</a></li>
                 </ul>
               </div>
               <div class="mega-col">
-                <h2 class="mega-title">Work with us</h2>
+                <p class="mega-title">Work with us</p>
                 <a class="mega-lead" href="#partners">Partners and collaboration</a>
                 <ul class="mega-links">
                   <li><a href="#contact">Partner with us</a></li>
@@ -121,7 +140,7 @@
                 </ul>
               </div>
               <div class="mega-feature">
-                <h2 class="mega-title">Contact us</h2>
+                <p class="mega-title">Contact us</p>
                 <a class="feature-card" href="#contact">
                   <span class="feature-img" aria-hidden="true"></span>
                   <span class="feature-body">
@@ -177,7 +196,7 @@
           <div class="theme-body">
             <h3>Climate and Health</h3>
             <p>Understanding and reducing the health risks of a changing climate.</p>
-            <a href="#focus-climate-health" class="more">Read more</a>
+            <a href="/climate-and-health" class="more">Read more<span class="visually-hidden"> about Climate and Health</span></a>
           </div>
         </article>
         <article class="theme-card accent-crimson">
@@ -187,7 +206,7 @@
           <div class="theme-body">
             <h3>Health Emergencies and Emergency Care</h3>
             <p>Helping health systems prepare for and respond to emergencies, and strengthening emergency and prehospital care.</p>
-            <a href="#focus-health-emergencies" class="more">Read more</a>
+            <a href="/health-emergencies" class="more">Read more<span class="visually-hidden"> about Health Emergencies and Emergency Care</span></a>
           </div>
         </article>
         <article class="theme-card accent-teal">
@@ -197,7 +216,7 @@
           <div class="theme-body">
             <h3>Disaster and Climate Resilient Development</h3>
             <p>Reducing disaster and climate risk and building resilient, inclusive communities and institutions.</p>
-            <a href="#focus-resilient-development" class="more">Read more</a>
+            <a href="/disaster-and-climate-resilience" class="more">Read more<span class="visually-hidden"> about Disaster and Climate Resilient Development</span></a>
           </div>
         </article>
       </div>
@@ -321,6 +340,7 @@
               <h4 class="focus-panel-title">Climate and Health</h4>
               <p>Climate change poses growing risks to human health, and to the health services people depend on. ICHD helps health authorities, health facilities and communities understand these risks and adapt to them.</p>
               <p class="focus-sdgs">Primary SDGs: 3 and 13 &middot; Supporting: 6 and 17</p>
+              <p class="focus-page-link"><a href="/climate-and-health" class="more">Full page: Climate and Health</a></p>
             </div>
             <div>
               <h4 class="list-title">Key areas of engagement</h4>
@@ -355,6 +375,7 @@
               <h4 class="focus-panel-title">Health Emergencies and Emergency Care</h4>
               <p>Strong, resilient health systems protect people during emergencies, disasters and climate shocks, and keep essential services running. ICHD supports preparedness, response and emergency care, from the community to the hospital.</p>
               <p class="focus-sdgs">Primary SDG: 3 &middot; Supporting: 11, 13 and 17</p>
+              <p class="focus-page-link"><a href="/health-emergencies" class="more">Full page: Health Emergencies and Emergency Care</a></p>
             </div>
             <div>
               <h4 class="list-title">Key areas of engagement</h4>
@@ -391,6 +412,7 @@
               <h4 class="focus-panel-title">Disaster and Climate Resilient Development</h4>
               <p>Development lasts only when communities and institutions can manage risk and adapt to change. ICHD supports inclusive, risk-informed development that is closely connected to climate, disaster and health risks.</p>
               <p class="focus-sdgs">Primary SDGs: 11 and 13 &middot; Supporting: 10 and 17</p>
+              <p class="focus-page-link"><a href="/disaster-and-climate-resilience" class="more">Full page: Disaster and Climate Resilient Development</a></p>
             </div>
             <div>
               <h4 class="list-title">Key areas of engagement</h4>
@@ -650,6 +672,14 @@
           <li><a href="#research">Research</a></li>
           <li><a href="#partners">Partnerships</a></li>
           <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Focus areas</h4>
+        <ul class="footer-links">
+          <li><a href="/climate-and-health">Climate and Health</a></li>
+          <li><a href="/health-emergencies">Health Emergencies and Emergency Care</a></li>
+          <li><a href="/disaster-and-climate-resilience">Disaster and Climate Resilient Development</a></li>
         </ul>
       </div>
       <div>
