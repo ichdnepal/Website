@@ -83,6 +83,7 @@ Climate change poses growing risks to human health, and to the health services p
 Key areas of engagement:
 
 - Climate-sensitive health risks and disease vulnerability
+- Mental health and wellbeing impacts of climate change, heat and climate-related loss
 - Climate and health vulnerability assessments and health adaptation planning
 - Climate-resilient and environmentally sustainable health facilities
 - Environmental health, including pollution and climate-resilient water, sanitation and hygiene
@@ -105,6 +106,8 @@ Key areas of engagement:
 - Health emergency simulation exercises
 - Surveillance, risk communication and community engagement for epidemics and other health threats
 - Health facility preparedness and continuity of essential health services
+- Mental health and psychosocial support (MHPSS) in emergencies, for affected communities and responders
+- Digital health for emergencies: health information systems, digital surveillance and telemedicine
 
 Primary SDG: 3 · Supporting SDGs: 11, 13 and 17
 
@@ -130,6 +133,7 @@ Primary SDGs: 11 and 13 · Supporting SDGs: 10 and 17
 
 - Gender equality and social inclusion (GESI)
 - Research and evidence
+- Digital health and innovation
 - Policy, governance and institutional strengthening
 - Monitoring, evaluation, accountability and learning (MEAL)
 - Safeguarding and protection from sexual exploitation, abuse and harassment (PSEAH)
@@ -190,6 +194,7 @@ Research is central to how ICHD works. Our research priorities follow our focus 
 - Health emergency preparedness, response and emergency care
 - Disaster risk reduction, climate adaptation and community resilience
 - Environmental health
+- Mental health and psychosocial support
 - Governance, institutional capacity and implementation research
 
 We plan to publish research reports, policy briefs, technical guidance, vulnerability and risk assessments, evaluation reports, training resources and peer-reviewed papers.
