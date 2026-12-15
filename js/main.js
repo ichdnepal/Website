@@ -17,6 +17,18 @@
     });
   }
 
+  // Announcement bar: closing it hides it, and remembers that for this announcement
+  var announce = document.getElementById("announce");
+  var announceClose = announce && announce.querySelector(".announce-close");
+  if (announceClose) {
+    announceClose.hidden = false;
+    announceClose.addEventListener("click", function () {
+      announce.hidden = true;
+      try { localStorage.setItem("ichd-announce-closed", announce.getAttribute("data-announce")); } catch (e) {}
+      if (brandLink) brandLink.focus();
+    });
+  }
+
   // Header shadow on scroll
   var header = document.querySelector(".site-header");
   function onScroll() {
