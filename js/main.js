@@ -2,9 +2,66 @@
 (function () {
   "use strict";
 
+  // Text the script writes, in the language of the page
+  var isNepali = document.documentElement.lang === "ne";
+  var TEXT = isNepali
+    ? { openMenu: "मेनु खोल्नुहोस्", closeMenu: "मेनु बन्द गर्नुहोस्" }
+    : { openMenu: "Open menu", closeMenu: "Close menu" };
+  function nepaliDigits(n) {
+    return String(n).replace(/[0-9]/g, function (d) { return "०१२३४५६७८९".charAt(d); });
+  }
+
   // Footer year
   var yearEl = document.getElementById("year");
-  if (yearEl) yearEl.textContent = new Date().getFullYear();
+  if (yearEl) {
+    var year = new Date().getFullYear();
+    yearEl.textContent = isNepali ? nepaliDigits(year) : year;
+  }
+
+  // Language switch: keep the reader at the same section of the page
+  var langSwitch = document.querySelector(".lang-switch");
+  if (langSwitch) {
+    langSwitch.addEventListener("click", function () {
+      var href = langSwitch.getAttribute("href");
+      if (location.hash && href.indexOf("#") < 0) langSwitch.setAttribute("href", href + location.hash);
+    });
+  }
+
+  // Nepali pages: once per visit, a notice that the Nepali translation was made with AI support
+  var NOTICE_KEY = "ichd-ne-ai-notice";
+  var noticeSeen = false;
+  try { noticeSeen = sessionStorage.getItem(NOTICE_KEY) === "1"; } catch (e) {}
+  if (isNepali && !noticeSeen && window.HTMLDialogElement) {
+    var notice = document.createElement("dialog");
+    notice.className = "ai-notice";
+    notice.setAttribute("lang", "ne");
+    notice.setAttribute("aria-labelledby", "ai-notice-title");
+    notice.setAttribute("aria-describedby", "ai-notice-text");
+    notice.innerHTML =
+      '<div class="ai-notice-body">' +
+        '<svg class="ai-notice-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7.5v.01"/></svg>' +
+        '<h2 id="ai-notice-title">सूचना</h2>' +
+        '<p id="ai-notice-text">यस वेबसाइटको नेपाली अनुवाद कृत्रिम बौद्धिकता (एआई)को सहयोगमा तयार गरिएको हो।</p>' +
+        '<form method="dialog" class="ai-notice-actions">' +
+          '<button class="btn btn-navy btn-sm" autofocus>ठीक छ</button>' +
+          '<a class="ai-notice-english" hreflang="en">अंग्रेजी संस्करण हेर्नुहोस्</a>' +
+        '</form>' +
+      '</div>';
+    var english = notice.querySelector(".ai-notice-english");
+    english.setAttribute("href", (langSwitch && langSwitch.getAttribute("href")) || "/");
+    english.addEventListener("click", function () {
+      if (location.hash && english.getAttribute("href").indexOf("#") < 0) english.setAttribute("href", english.getAttribute("href") + location.hash);
+    });
+    notice.addEventListener("close", function () {
+      try { sessionStorage.setItem(NOTICE_KEY, "1"); } catch (e) {}
+    });
+    // A click on the dimmed page around the notice also closes it
+    notice.addEventListener("click", function (e) {
+      if (e.target === notice) notice.close();
+    });
+    document.body.appendChild(notice);
+    try { notice.showModal(); } catch (e) { notice.remove(); }
+  }
 
   // Logo: play the drawing animation again when the pointer moves onto it
   var brandMark = document.querySelector(".brand-mark");
@@ -43,17 +100,17 @@
   function closeNav() {
     nav.classList.remove("open");
     toggle.setAttribute("aria-expanded", "false");
-    toggle.setAttribute("aria-label", "Open menu");
+    toggle.setAttribute("aria-label", TEXT.openMenu);
   }
   toggle.addEventListener("click", function () {
     var open = nav.classList.toggle("open");
     toggle.setAttribute("aria-expanded", String(open));
-    toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    toggle.setAttribute("aria-label", open ? TEXT.closeMenu : TEXT.openMenu);
   });
   // "About us" drop-down panel: hover or click on desktop, accordion on mobile
   var megaItem = nav.querySelector(".has-mega");
   var megaToggle = megaItem && megaItem.querySelector(".mega-toggle");
-  var desktop = window.matchMedia("(min-width: 861px)");
+  var desktop = window.matchMedia("(min-width: 981px)");
   var megaTimer;
   function setMega(open) {
     clearTimeout(megaTimer);

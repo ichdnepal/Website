@@ -1,27 +1,87 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://ichdnepal.org/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ichdnepal.org/"/>
+    <xhtml:link rel="alternate" hreflang="ne" href="https://ichdnepal.org/ne/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ichdnepal.org/"/>
+  </url>
+  <url>
+    <loc>https://ichdnepal.org/ne/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ichdnepal.org/"/>
+    <xhtml:link rel="alternate" hreflang="ne" href="https://ichdnepal.org/ne/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ichdnepal.org/"/>
   </url>
   <url>
     <loc>https://ichdnepal.org/climate-and-health</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ichdnepal.org/climate-and-health"/>
+    <xhtml:link rel="alternate" hreflang="ne" href="https://ichdnepal.org/ne/climate-and-health"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ichdnepal.org/climate-and-health"/>
+  </url>
+  <url>
+    <loc>https://ichdnepal.org/ne/climate-and-health</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ichdnepal.org/climate-and-health"/>
+    <xhtml:link rel="alternate" hreflang="ne" href="https://ichdnepal.org/ne/climate-and-health"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ichdnepal.org/climate-and-health"/>
   </url>
   <url>
     <loc>https://ichdnepal.org/health-emergencies</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ichdnepal.org/health-emergencies"/>
+    <xhtml:link rel="alternate" hreflang="ne" href="https://ichdnepal.org/ne/health-emergencies"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ichdnepal.org/health-emergencies"/>
+  </url>
+  <url>
+    <loc>https://ichdnepal.org/ne/health-emergencies</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ichdnepal.org/health-emergencies"/>
+    <xhtml:link rel="alternate" hreflang="ne" href="https://ichdnepal.org/ne/health-emergencies"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ichdnepal.org/health-emergencies"/>
   </url>
   <url>
     <loc>https://ichdnepal.org/disaster-and-climate-resilience</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ichdnepal.org/disaster-and-climate-resilience"/>
+    <xhtml:link rel="alternate" hreflang="ne" href="https://ichdnepal.org/ne/disaster-and-climate-resilience"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ichdnepal.org/disaster-and-climate-resilience"/>
+  </url>
+  <url>
+    <loc>https://ichdnepal.org/ne/disaster-and-climate-resilience</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ichdnepal.org/disaster-and-climate-resilience"/>
+    <xhtml:link rel="alternate" hreflang="ne" href="https://ichdnepal.org/ne/disaster-and-climate-resilience"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ichdnepal.org/disaster-and-climate-resilience"/>
   </url>
   <url>
     <loc>https://ichdnepal.org/safeguarding</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ichdnepal.org/safeguarding"/>
+    <xhtml:link rel="alternate" hreflang="ne" href="https://ichdnepal.org/ne/safeguarding"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ichdnepal.org/safeguarding"/>
+  </url>
+  <url>
+    <loc>https://ichdnepal.org/ne/safeguarding</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ichdnepal.org/safeguarding"/>
+    <xhtml:link rel="alternate" hreflang="ne" href="https://ichdnepal.org/ne/safeguarding"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ichdnepal.org/safeguarding"/>
   </url>
   <url>
     <loc>https://ichdnepal.org/resources</loc>
     <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ichdnepal.org/resources"/>
+    <xhtml:link rel="alternate" hreflang="ne" href="https://ichdnepal.org/ne/resources"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ichdnepal.org/resources"/>
+  </url>
+  <url>
+    <loc>https://ichdnepal.org/ne/resources</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ichdnepal.org/resources"/>
+    <xhtml:link rel="alternate" hreflang="ne" href="https://ichdnepal.org/ne/resources"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ichdnepal.org/resources"/>
   </url>
 </urlset>

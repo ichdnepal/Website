@@ -21,9 +21,9 @@
   --shadow: 0 6px 20px rgba(11, 61, 79, 0.07);
   --shadow-lg: 0 16px 40px rgba(11, 61, 79, 0.14);
 
-  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  --font-head: "Fraunces", Georgia, "Times New Roman", serif;
-  --font-display: "Oswald", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Inter", "Mukta", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-head: "Fraunces", "Noto Serif Devanagari", Georgia, "Times New Roman", serif;
+  --font-display: "Oswald", "Mukta", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
 
   /* distance from the viewport edge to the content column */
   --edge: max(1.25rem, calc((100vw - 1180px) / 2));
@@ -170,7 +170,7 @@ p  { margin: 0 0 1em; }
 .brand-text strong { font-family: var(--font-display); font-size: 1.55rem; font-weight: 700; letter-spacing: 0.05em; }
 .brand-text small { font-size: 0.72rem; color: var(--muted); }
 
-.site-nav { display: flex; align-items: center; gap: 1.9rem; }
+.site-nav { display: flex; align-items: center; gap: 1.9rem; margin-left: auto; }
 .site-nav > a:not(.btn) {
   font-family: var(--font-head);
   color: var(--navy);
@@ -1141,7 +1141,8 @@ p  { margin: 0 0 1em; }
   .focus-panel { grid-template-columns: 1fr; padding: 1.5rem 1.4rem; margin-top: -0.6rem; }
 }
 
-@media (max-width: 860px) {
+/* The menu folds into a button below 980px, where the full menu no longer fits on one line */
+@media (max-width: 980px) {
   .nav-toggle { display: flex; }
   .site-nav {
     position: absolute;
@@ -1175,7 +1176,9 @@ p  { margin: 0 0 1em; }
   .mega-links a { font-size: 0.97rem; }
   .site-nav .mega a { padding: 0; border-bottom: 0; }
   .mega-feature { display: none; }
+}
 
+@media (max-width: 860px) {
   .split { grid-template-columns: 1fr; }
   .footer-grid { grid-template-columns: 1fr 1fr; }
   .footer-grid > div:first-child { grid-column: 1 / -1; }
@@ -1459,8 +1462,90 @@ p  { margin: 0 0 1em; }
 }
 
 /* Mid widths: keep the six menu items on one line before the menu folds at 860px */
-@media (min-width: 861px) and (max-width: 1100px) {
+@media (min-width: 981px) and (max-width: 1100px) {
   .site-nav { gap: 1.15rem; }
   .site-nav > a:not(.btn), .mega-toggle { white-space: nowrap; font-size: 0.95rem; }
   .brand-text small { display: none; }
+}
+
+/* ---------- Language switch ---------- */
+/* Opens the same page in the other language. System fonts, so English pages do
+   not download a Devanagari web font just for this one word. */
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-left: 1.4rem;
+  padding: 0.3rem 0.8rem 0.3rem 0.65rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-family: system-ui, -apple-system, "Segoe UI", "Nirmala UI", Roboto, sans-serif;
+  font-size: 0.93rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--navy);
+  white-space: nowrap;
+  transition: border-color 0.2s, background-color 0.2s;
+}
+.lang-switch:hover { border-color: var(--navy); background: var(--paper); }
+.lang-switch:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+.lang-switch svg { width: 17px; height: 17px; flex-shrink: 0; fill: none; stroke: currentColor; stroke-width: 1.6; }
+@media (min-width: 981px) and (max-width: 1100px) {
+  .lang-switch { margin-left: 1rem; padding: 0.3rem 0.65rem; }
+}
+@media (max-width: 980px) {
+  .lang-switch { order: 1; margin-left: auto; margin-right: 0.5rem; }
+  .nav-toggle { order: 2; }
+}
+
+/* ---------- Nepali pages ---------- */
+/* Devanagari letters join along a top line, so spacing letters apart breaks words */
+:lang(ne) { letter-spacing: normal !important; }
+/* Devanagari has no italic, and slanting it makes it harder to read */
+:lang(ne) .hero-tagline,
+:lang(ne) .page-hero-lead,
+:lang(ne) em,
+:lang(ne) i { font-style: normal; }
+/* Vowel signs sit above and below the letters, so lines need more room */
+html:lang(ne) body { line-height: 1.8; }
+:lang(ne) h1, :lang(ne) h2, :lang(ne) h3, :lang(ne) h4 { line-height: 1.4; }
+:lang(ne) .hero h1, :lang(ne) .page-hero h1 { line-height: 1.3; }
+/* Small Devanagari reads smaller than Latin at the same size */
+:lang(ne) .brand-text small { font-size: 0.78rem; line-height: 1.25; }
+
+/* ---------- AI translation notice (Nepali pages) ---------- */
+/* Built by main.js; shown once per visit */
+.ai-notice {
+  width: min(30rem, calc(100vw - 2rem));
+  max-width: none;
+  padding: 0;
+  border: 0;
+  border-top: 4px solid var(--gold);
+  border-radius: var(--radius);
+  background: var(--white);
+  color: var(--ink);
+  box-shadow: var(--shadow-lg);
+}
+.ai-notice[open] { animation: ai-notice-in 0.25s ease-out; }
+.ai-notice::backdrop { background: rgba(7, 42, 55, 0.6); }
+.ai-notice-body { padding: 1.6rem 1.75rem 1.5rem; }
+.ai-notice-icon {
+  width: 34px;
+  height: 34px;
+  margin-bottom: 0.7rem;
+  fill: none;
+  stroke: var(--teal);
+  stroke-width: 1.8;
+  stroke-linecap: round;
+}
+.ai-notice h2 { font-size: 1.4rem; margin: 0 0 0.4rem; }
+.ai-notice p { margin: 0 0 1.4rem; font-size: 1.08rem; }
+.ai-notice-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.4rem; margin: 0; }
+.ai-notice-english { font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+@keyframes ai-notice-in {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ai-notice[open] { animation: none; }
 }
