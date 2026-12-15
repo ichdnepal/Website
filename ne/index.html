@@ -96,8 +96,8 @@
 <body>
 
   <!-- ============ HEADER ============ -->
-  <!-- Announcement bar: to announce something new, change the text and link, and give
-       data-announce a new value so visitors who closed the last one see this one -->
+  <!-- Announcement bar: to announce something new, change the text, the link and
+       data-announce. Closing the bar hides it only until the visitor next comes to the site. -->
   <aside id="announce" class="announce" data-announce="pdna-2026" aria-label="सूचना">
     <div class="container announce-inner">
       <span class="tag tag-new announce-tag">नयाँ<span class="announce-tag-more"> प्रकाशन</span></span>
@@ -107,7 +107,7 @@
       </button>
     </div>
   </aside>
-  <script>try{var a=document.getElementById("announce");if(localStorage.getItem("ichd-announce-closed")===a.getAttribute("data-announce"))a.hidden=true}catch(e){}</script>
+  <script>try{var a=document.getElementById("announce");if(sessionStorage.getItem("ichd-announce-closed")===a.getAttribute("data-announce"))a.hidden=true}catch(e){}</script>
   <header class="site-header">
     <div class="container nav-wrap">
       <a href="#top" class="brand" aria-label="ICHD गृहपृष्ठ">
@@ -748,6 +748,6 @@
     </div>
   </footer>
 
-  <script src="/js/main.js?v=86231406e1"></script>
+  <script src="/js/main.js?v=7d9edb2457"></script>
 </body>
 </html>

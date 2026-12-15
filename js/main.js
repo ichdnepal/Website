@@ -74,14 +74,15 @@
     });
   }
 
-  // Announcement bar: closing it hides it, and remembers that for this announcement
+  // Announcement bar: closing it hides it for the rest of this visit only
+  try { localStorage.removeItem("ichd-announce-closed"); } catch (e) {} // left by the old, permanent close
   var announce = document.getElementById("announce");
   var announceClose = announce && announce.querySelector(".announce-close");
   if (announceClose) {
     announceClose.hidden = false;
     announceClose.addEventListener("click", function () {
       announce.hidden = true;
-      try { localStorage.setItem("ichd-announce-closed", announce.getAttribute("data-announce")); } catch (e) {}
+      try { sessionStorage.setItem("ichd-announce-closed", announce.getAttribute("data-announce")); } catch (e) {}
       if (brandLink) brandLink.focus();
     });
   }
