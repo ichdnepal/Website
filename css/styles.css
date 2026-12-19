@@ -793,6 +793,12 @@ p  { margin: 0 0 1em; }
 .channel-icon svg { width: 24px; height: 24px; }
 .channel-facebook .channel-icon { background: #1877f2; }
 .channel-facebook .channel-icon svg { fill: #ffffff; }
+.channel-instagram .channel-icon {
+  background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285aeb 90%);
+}
+.channel-instagram .channel-icon svg {
+  fill: none; stroke: #ffffff; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;
+}
 .channel-email .channel-icon { background: var(--teal-soft); }
 .channel-email .channel-icon svg {
   fill: none; stroke: var(--teal); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;
